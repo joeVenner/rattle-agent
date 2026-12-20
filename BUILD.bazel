@@ -1,0 +1,9 @@
+load("@rattle//bazel:rules.bzl", "rattle_binary")
+
+# A proof of concept: no proofs yet, so the build skips them.
+rattle_binary(
+    name = "rattle-agent",
+    root = "src/main.rs",
+    proved = False,
+    deps = ["@rattle//library/std"],
+)

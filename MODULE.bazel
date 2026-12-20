@@ -1,0 +1,11 @@
+"""rattle-agent: a proof-of-concept chat agent written in Rattle."""
+
+module(name = "rattle_agent")
+
+bazel_dep(name = "rattle")
+local_path_override(
+    module_name = "rattle",
+    # The `rattle/` folder inside a checkout of the Rattle repository.
+    # Change this if your checkout is somewhere else.
+    path = "../rattle/rattle",
+)
